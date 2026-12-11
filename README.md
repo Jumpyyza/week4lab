@@ -6,7 +6,7 @@
 2. **Server Monitoring System** — เว็บแดชบอร์ดแสดงสถานะ Online / Offline ของเซิร์ฟเวอร์เป้าหมาย
 
 ## สมาชิกผู้พัฒนา
-- `<ชื่อ-นามสกุล>` (รหัสนักศึกษา `<รหัสนักศึกษา>`)
+6814951009 ธนดล จิตหาญ
 
 ## โครงสร้างโปรเจกต์
 
@@ -61,7 +61,9 @@ docker compose start server1    # กลับมาสลับกันตา�
 
 | Server 1 | Server 2 |
 |---|---|
-| ![Server 1](docs/screenshots/lb-server1.png) | ![Server 2](docs/screenshots/lb-server2.png) |
+<img width="1919" height="936" alt="image" src="https://github.com/user-attachments/assets/7eebd8f5-23bf-427e-a0bf-729356a14083" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7606c18a-8008-49c9-8b83-1329fe4df9e2" />
+
 
 หยุดระบบ: `docker compose down`
 
@@ -92,11 +94,13 @@ cp config/servers.offline-demo.json config/servers.json
 
 **ตอนปกติ (Online)**
 
-![Server Online](docs/screenshots/dashboard-online.png)
+<img width="1228" height="815" alt="image" src="https://github.com/user-attachments/assets/1f47fd6c-b18f-49b5-a44f-8c064be77e48" />
+
 
 **ตอนจำลองการล่ม (Offline)**
 
-![Server Offline](docs/screenshots/dashboard-offline.png)
+<img width="812" height="424" alt="image" src="https://github.com/user-attachments/assets/152eeed1-309a-4e44-aad0-94cfd798e2d6" />
+
 
 หยุดระบบ: `docker compose down`
 
