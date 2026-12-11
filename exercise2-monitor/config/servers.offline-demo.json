@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Server 1",
+        "host": "example.com",
+        "port": 80
+    },
+    {
+        "name": "Server 2",
+        "host": "example.org",
+        "port": 443
+    },
+    {
+        "name": "Server 3",
+        "host": "192.168.1.10",
+        "port": 22
+    },
+    {
+        "name": "Server 4",
+        "host": "myserver.local",
+        "port": 8080
+    }
+]

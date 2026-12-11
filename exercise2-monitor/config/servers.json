@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Server 1",
+        "host": "example.com",
+        "port": 80
+    },
+    {
+        "name": "Server 2",
+        "host": "example.org",
+        "port": 443
+    }
+]

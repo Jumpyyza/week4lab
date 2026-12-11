@@ -1,0 +1,18 @@
+services:
+  load_balancer:
+    build: ./load_balancer
+    ports:
+      - "8080:80"        # เปิดเบราว์เซอร์ที่ http://localhost:8080
+    depends_on:
+      - server1
+      - server2
+
+  server1:
+    build: ./server1
+    expose:
+      - "9000"
+
+  server2:
+    build: ./server2
+    expose:
+      - "9000"

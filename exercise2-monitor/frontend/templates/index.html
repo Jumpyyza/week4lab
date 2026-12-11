@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="10">
+    <title>Server Monitoring System</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            max-width: 40rem;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            color: #1f2933;
+        }
+        h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+        .hint { color: #52606d; margin-top: 0; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid #d9e2ec; }
+        th { background: #f0f4f8; }
+        .online  { color: #0b6e2e; font-weight: 600; }
+        .offline { color: #b42318; font-weight: 600; }
+        .online::before, .offline::before {
+            content: "";
+            display: inline-block;
+            width: .6rem; height: .6rem;
+            border-radius: 50%;
+            margin-right: .5rem;
+            background: currentColor;
+        }
+    </style>
+</head>
+<body>
+    <h1>Server Monitoring System</h1>
+    <p class="hint">รีเฟรชอัตโนมัติทุก 10 วินาที</p>
+    <table>
+        <tr>
+            <th>Server</th>
+            <th>Status</th>
+        </tr>
+        {% for server, status in server_status.items() %}
+        <tr>
+            <td>{{ server }}</td>
+            <td class="{{ 'online' if status == 'Online' else 'offline' }}">{{ status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

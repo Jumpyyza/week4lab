@@ -1,0 +1,12 @@
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:9500"      # เปิดเบราว์เซอร์ที่ http://localhost:8080
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    volumes:
+      - ./config:/app/config:ro   # แก้ servers.json บนเครื่อง แล้วรีเฟรชหน้าเว็บได้เลย
